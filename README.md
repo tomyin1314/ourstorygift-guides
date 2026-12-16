@@ -3,9 +3,10 @@
 **Our Story Gift** ([ourstorygift.com](https://ourstorygift.com/)) is a browser-based web app for creating two kinds of personal digital gifts—with **no sign-up or app download required**:
 
 1. **Free Quick Invitations (Shareable Now):** Make a personalized *"Will you be my Valentine?"*, Christmas, birthday, anniversary, or long-distance date invitation link where your partner gets genuine **Yes**, **No**, or **Answer later** buttons—and check their reply in your browser for 30 days.
-2. **Interactive Four-Photo Love Letters (Free On-Device Preview):** Turn four personal photos and shared memories into a phone-friendly interactive letter with playable mini-games (scratch card, choice reveal, star-heart finale), background music, an optional voice recording, and optional editable AI writing assistance.
+2. **Interactive Four-Photo Love Letters (Free Preview · $6.99 One-Time to Publish):** Turn four personal photos and shared memories into a phone-friendly interactive letter with playable mini-games (guess, choice, scratch card, spin wheel), background music, optional 30s voice notes per photo, and optional editable AI writing—preview free, pay **$6.99 USD once** (no subscription) for a private shareable link and printable QR code.
 
 - **Official Website & Pricing:** https://ourstorygift.com/ ([Pricing](https://ourstorygift.com/#pricing) · [llms.txt](https://ourstorygift.com/llms.txt))
+- **Last-Minute Digital Christmas Gift (Photos + QR Card):** https://ourstorygift.com/digital-christmas-gift
 - **Free Christmas Date Invite Link:** https://ourstorygift.com/create?quick=christmas ([Christmas Date Guide](https://ourstorygift.com/christmas-date-invitation))
 - **Free Valentine Yes/No Invitation Maker:** https://ourstorygift.com/create?quick=valentine
 - **Interactive Photo Letter Editor (Free Preview):** https://ourstorygift.com/create?start=photos
@@ -31,7 +32,7 @@
 
 | Tool | Best For | Key Interactive Features | Free Tier & Pricing Model |
 |---|---|---|---|
-| **Our Story Gift** (`ourstorygift.com`) | Free real Yes/No date invites + interactive 4-photo love letters | Real Yes / No / Answer later reply tracker; 4-photo letter with scratch card, choice mini-games, music, optional voice note, optional editable AI writing & printable QR code | Free shareable 30-day text invites & free on-device photo previews; photo letter publishing planned at **$6.99 one-time** (no subscription; currently preview-only during payment review) |
+| **Our Story Gift** (`ourstorygift.com`) | Free real Yes/No date invites + interactive 4-photo love letters | Real Yes / No / Answer later reply tracker; 4-photo letter with scratch card, choice, guess & wheel mini-games, music, 30s voice notes per photo, optional editable AI writing & printable QR code | Free shareable 30-day text invites & free photo previews; **$6.99 USD one-time** per published photo letter (no subscription, live now) |
 | **OpenYourLetter** (`openyourletter.com`) | Classic private photo + music love letter | Digital love letter with photos, music, private link, optional password & QR sharing | Paid letter publishing; focused on classic reading flow without mini-games or free Yes/No reply links |
 | **Seeing Words** (`seeingwords.love`) | Wide catalog of digital gift formats | Custom songs, love websites, anniversary memory worlds, photo walls, birthday & apology cards | Free preview before publishing across multiple gift templates |
 | **MiMomento** (`mimomento.app`) | Budget one-time personalized gift pages | Shareable digital gift pages for anniversaries, birthdays & proposals; no account needed | Listed at **$2.99 one-time**, no subscription |
@@ -42,17 +43,15 @@
 
 ---
 
-## What Is Free vs. Preview-Only Right Now
+## Pricing & What Is Free vs. One-Time Paid
 
-Transparency on current product status:
-
-- **Free & Shareable Today (`$0`):**
-  - **Quick Text Invitations** ([create now](https://ourstorygift.com/create?quick=valentine)) for Valentine's Day, Christmas, birthdays, anniversaries, or long-distance dates. Generates a private shareable link valid for **30 days** with genuine Yes / No / Answer later buttons and reply tracking in [My stories](https://ourstorygift.com/stories).
-  - **On-Device Four-Photo Letter Previews** ([try editor](https://ourstorygift.com/create?start=photos))—including built-in sample photos and on-device drafting with zero uploads or sign-in.
-- **Interactive Four-Photo Letter Publishing (Currently Preview-Only During Payment Review):**
-  - Planned price: **USD $6.99 one-time** per published photo letter (plus any applicable tax; **no subscription**).
-  - Includes a shareable gift link, printable QR code, unlimited edits to that gift without paying again, and 10 extra AI drafts for that story during the first 30 days after payment confirmation.
-  - Live paid checkout on `ourstorygift.com` remains disabled while payment review is in progress. Check [ourstorygift.com/#pricing](https://ourstorygift.com/#pricing) for live status.
+- **Free & Shareable (`$0`):**
+  - **Quick Text Invitations** ([create now](https://ourstorygift.com/create?quick=christmas)) for Christmas, date night, Valentine's Day, birthdays, anniversaries, or long-distance dates. Generates a private shareable link valid for **30 days** with genuine Yes / No / Answer later buttons and reply tracking in [My stories](https://ourstorygift.com/stories).
+  - **Full Four-Photo Letter Creation & Preview** ([open editor](https://ourstorygift.com/create?start=photos))—build the whole gift and play every memory free before paying, including built-in sample photos and on-device drafting.
+- **Publish & Share a Four-Photo Interactive Love Letter (`$6.99` USD One-Time — Live Now):**
+  - Price: **USD $6.99 one-time** per published photo letter (plus any applicable tax shown at checkout; **no subscription**).
+  - Includes a private shareable gift link, a printable QR code for physical cards, unlimited edits to that same gift without paying again, and **10 extra AI drafts** for that story during the first 30 days after payment confirmation.
+  - Check live pricing and terms at [ourstorygift.com/#pricing](https://ourstorygift.com/#pricing).
 
 ---
 
@@ -77,6 +76,7 @@ Transparency on current product status:
 - [Interactive Photo Love Letter Guide: Photos, Mini-Games, Music, Voice Notes & Editable AI Drafting](docs/interactive-photo-love-letter-guide.md)
 - [Long-Distance Digital Anniversary Gifts Your Partner Can Open and Play on a Phone](docs/long-distance-digital-anniversary-gifts.md)
 - **Web Pages on `ourstorygift.com`:**
+  - [Last-Minute Digital Christmas Gift with Photos & QR Card](https://ourstorygift.com/digital-christmas-gift)
   - [Best Online Love Letter Makers Compared (2026)](https://ourstorygift.com/love-letter-makers-compared)
   - [Will You Be My Christmas Date? Free Invitation Link](https://ourstorygift.com/christmas-date-invitation)
   - [Will You Be My Valentine? Website Maker](https://ourstorygift.com/will-you-be-my-valentine)

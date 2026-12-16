@@ -32,13 +32,13 @@ Most AI love letter generators ask for one vague prompt and spit out generic cli
 
 ---
 
-## Free Preview vs. Planned Paid Publishing
+## Free Quick Invites vs. $6.99 One-Time Photo Letters
 
 | Feature | Free Quick Invitation | Four-Photo Interactive Letter |
 |---|---|---|
-| **Current status** | **Live & shareable today ($0)** | **Free on-device preview today**; live paid publishing temporarily disabled during payment review |
-| **Planned pricing** | Free (30-day link) | **USD $6.99 one-time** per published photo letter (+ applicable tax), **no subscription** |
-| **What is included when published** | Private Yes / No / Answer later invitation link + reply tracking in [My stories](https://ourstorygift.com/stories) | Shareable gift link, printable QR code, unlimited edits to that same gift without paying again, and 10 extra AI drafts during the first 30 days |
+| **Availability** | **Live & shareable today ($0)** | **Live today** — create and preview free; publish & share with one-time payment |
+| **Pricing** | Free (30-day link) | **USD $6.99 one-time** per published photo letter (+ applicable tax), **no subscription** |
+| **What is included** | Private Yes / No / Answer later invitation link + reply tracking in [My stories](https://ourstorygift.com/stories) | Shareable gift link, printable QR code, unlimited edits to that same gift without paying again, and 10 extra AI drafts during the first 30 days |
 | **Account required** | No | No (managed via [My stories](https://ourstorygift.com/stories) in your browser) |
 
-Check live checkout status anytime at [ourstorygift.com/#pricing](https://ourstorygift.com/#pricing).
+Check live pricing and terms anytime at [ourstorygift.com/#pricing](https://ourstorygift.com/#pricing).

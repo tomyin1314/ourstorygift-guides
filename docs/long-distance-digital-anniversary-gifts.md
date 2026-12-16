@@ -23,7 +23,7 @@ Turn four photos that represent your relationship—your first trip, a screensho
 - **Guessing / choice mini-game** tied to an inside joke.
 - **Piano background music + optional short voice recording** so they hear your voice while reading.
 - **Test the exact recipient experience on your phone:** [ourstorygift.com/example?play=mix](https://ourstorygift.com/example?play=mix)
-- **Preview your own on-device for free:** [ourstorygift.com/create?start=photos](https://ourstorygift.com/create?start=photos) *(Note: on-device photo previews are free; live $6.99 one-time photo story publishing with a shareable link and printable QR code is temporarily disabled during payment review.)*
+- **Create and preview yours for free:** [ourstorygift.com/create?start=photos](https://ourstorygift.com/create?start=photos) *(Preview the complete gift free; pay **$6.99 USD once** with no subscription to publish your private link and download a printable QR code.)*
 
 ### 3. A Paired Playlist + Video-Date Clue Trail
 Combine a short 4-song shared playlist (one song for each chapter of the year) with a quick invitation link proposing the exact time to listen together on a call.

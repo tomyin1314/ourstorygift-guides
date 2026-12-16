@@ -30,6 +30,6 @@ Your recipient opens a sealed holiday envelope and sees three honest choices: **
 
 ---
 
-## Want to Add Four Photos, Music & Mini-Games?
+## Want to Add Four Photos, Music, Voice Notes & a Printable QR Code?
 
-For a deeper holiday or year-in-review gift, try the [four-photo interactive love letter preview](https://ourstorygift.com/create?start=photos) (or play [Jamie's live demo](https://ourstorygift.com/example?play=mix)). It combines four personal photos, four playable mini-games (guessing clue, multiple choice, scratch card, and spin wheel), six built-in tracks, optional 30-second voice notes per photo, and optional editable AI drafting. Paid photo-story publishing (planned **$6.99 USD one-time**, no subscription) is currently in preview-only mode while payment review finishes—couples can play the full four-photo preview together free on one screen or over a video call.
+For a deeper holiday or year-in-review gift, open our [Last-Minute Digital Christmas Gift guide](https://ourstorygift.com/digital-christmas-gift), start the [four-photo interactive love letter editor](https://ourstorygift.com/create?start=photos), or play [Jamie's live demo](https://ourstorygift.com/example?play=mix). It combines four personal photos, four playable mini-games (guessing clue, multiple choice, scratch card, and spin wheel), six built-in tracks, optional 30-second voice notes per photo, and optional editable AI drafting. Preview the whole gift for free, then pay **$6.99 USD once** (no subscription) to publish a private shareable link and download a printable QR code for a Christmas card.

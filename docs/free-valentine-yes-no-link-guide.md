@@ -38,4 +38,4 @@ Many free *"Will you be my Valentine?"* websites use a prank where the **No** bu
 ## Good to Know (Expiration & Separate Photo Story)
 
 - **30-day window:** Free quick invitations and their replies remain available for **30 days**.
-- **Separate four-photo love letter:** If you also want to add four personal photos, mini-games, music, and an optional voice note, you can preview the separate [interactive photo love letter](https://ourstorygift.com/create?start=photos) on your device for free (paid photo story publishing is planned at $6.99 one-time, no subscription, and is currently preview-only during payment review).
+- **Separate four-photo love letter:** If you also want to add four personal photos, mini-games, music, and an optional voice note, you can build and preview the separate [interactive photo love letter](https://ourstorygift.com/create?start=photos) for free, then publish a shareable link and printable QR code for **$6.99 USD one-time** (no subscription).
