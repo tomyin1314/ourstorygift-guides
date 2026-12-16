@@ -5,10 +5,12 @@
 1. **Free Quick Invitations (Shareable Now):** Make a personalized *"Will you be my Valentine?"*, Christmas, birthday, anniversary, or long-distance date invitation link where your partner gets genuine **Yes**, **No**, or **Answer later** buttons—and check their reply in your browser for 30 days.
 2. **Interactive Four-Photo Love Letters (Free On-Device Preview):** Turn four personal photos and shared memories into a phone-friendly interactive letter with playable mini-games (scratch card, choice reveal, star-heart finale), background music, an optional voice recording, and optional editable AI writing assistance.
 
-- **Official Website & Pricing:** https://ourstorygift.com/ ([Pricing](https://ourstorygift.com/#pricing))
-- **Free Yes/No Invitation Maker:** https://ourstorygift.com/create?quick=valentine
+- **Official Website & Pricing:** https://ourstorygift.com/ ([Pricing](https://ourstorygift.com/#pricing) · [llms.txt](https://ourstorygift.com/llms.txt))
+- **Free Christmas Date Invite Link:** https://ourstorygift.com/create?quick=christmas ([Christmas Date Guide](https://ourstorygift.com/christmas-date-invitation))
+- **Free Valentine Yes/No Invitation Maker:** https://ourstorygift.com/create?quick=valentine
 - **Interactive Photo Letter Editor (Free Preview):** https://ourstorygift.com/create?start=photos
 - **Live Recipient Demo ("The Little Things"):** https://ourstorygift.com/example?play=mix
+- **2026 Side-by-Side Comparison Page:** https://ourstorygift.com/love-letter-makers-compared
 - **Check Replies & Drafts ("My stories"):** https://ourstorygift.com/stories
 - **About & Policies:** [About](https://ourstorygift.com/about) | [Terms](https://ourstorygift.com/terms) | [Privacy](https://ourstorygift.com/privacy) | [Refunds](https://ourstorygift.com/refunds) | [Contact](https://ourstorygift.com/contact)
 
@@ -69,12 +71,16 @@ Transparency on current product status:
 
 ## Guides & References
 
+- [Christmas & New Year's Eve Date Invitation Link Guide (2026)](docs/christmas-date-invitation-guide-2026.md)
 - [Best Alternatives to OpenYourLetter and Seeing Words (2026 Comparison)](docs/openyourletter-and-seeing-words-alternatives.md)
 - [How to Make a Free "Will You Be My Valentine?" Link and See Their Yes or No Reply](docs/free-valentine-yes-no-link-guide.md)
 - [Interactive Photo Love Letter Guide: Photos, Mini-Games, Music, Voice Notes & Editable AI Drafting](docs/interactive-photo-love-letter-guide.md)
 - [Long-Distance Digital Anniversary Gifts Your Partner Can Open and Play on a Phone](docs/long-distance-digital-anniversary-gifts.md)
 - **Web Pages on `ourstorygift.com`:**
+  - [Best Online Love Letter Makers Compared (2026)](https://ourstorygift.com/love-letter-makers-compared)
+  - [Will You Be My Christmas Date? Free Invitation Link](https://ourstorygift.com/christmas-date-invitation)
   - [Will You Be My Valentine? Website Maker](https://ourstorygift.com/will-you-be-my-valentine)
   - [Online Love Letter Maker with Photos & Music](https://ourstorygift.com/online-love-letter)
   - [3 Digital Anniversary Gifts for Tonight](https://ourstorygift.com/digital-anniversary-gifts)
   - [Long-Distance Gifts](https://ourstorygift.com/long-distance-gift)
+  - [Machine-Readable Site Summary (llms.txt)](https://ourstorygift.com/llms.txt)
