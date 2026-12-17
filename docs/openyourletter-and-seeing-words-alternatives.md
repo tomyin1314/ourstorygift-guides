@@ -2,7 +2,7 @@
 
 If you are looking for alternatives to **OpenYourLetter** (`openyourletter.com`) and **Seeing Words** (`seeingwords.love`) to turn personal photos and shared memories into a digital gift your partner can open on a phone, the right choice depends on whether you want a **playable interactive letter**, a **simple low-cost gift page**, or a **free Yes/No invitation link you can send tonight**.
 
-This guide compares six real options in 2026—including **[Our Story Gift](https://ourstorygift.com/)**, **OpenYourLetter**, **Seeing Words**, **MiMomento**, **LoveTale**, and **Only Yes**—using publicly verifiable product features and transparent status notes.
+This guide compares nine real options in 2026—including **[Our Story Gift](https://ourstorygift.com/)**, **LoveMemo**, **2luv**, **Emocia**, **OpenYourLetter**, **Seeing Words**, **MiMomento**, **LoveTale**, and **Only Yes**—using publicly verifiable product features and transparent pricing notes (see also the full 10-tool matrix at [ourstorygift.com/love-letter-makers-compared](https://ourstorygift.com/love-letter-makers-compared)).
 
 ---
 
@@ -11,6 +11,9 @@ This guide compares six real options in 2026—including **[Our Story Gift](http
 | Product | Core Format | Interactive Elements | AI Writing | Free Shareable Option | Pricing Notes |
 |---|---|---|---|---|---|
 | **[Our Story Gift](https://ourstorygift.com/)** | Free Yes/No text invites + 4-photo interactive love letters | Scratch card, choice/guessing & wheel mini-games, music, 30s voice notes per photo, real Yes / No / Answer later reply tracking | Opt-in captions, clues & editable letter draft (no AI image/video generation) | Yes — free 30-day Yes/No text invitations + free full photo preview | **$6.99 USD one-time** per published photo letter (link + printable QR code, no subscription) |
+| **LoveMemo** (`lovememo.app`) | Anniversary / monthsary surprise pages & couple widget | 7 visual themes (Cinema, Wrapped, Mixtape, Classic, etc.) + together-since counter; link & QR | Manual setup in browser or mobile app | Free preview & free couple widget | One-time payment to publish; no 4-photo clue games or free Yes/No RSVP invite |
+| **2luv** (`2-luv.com`) | Multilingual envelope love letters & seasonal pages | Envelope reveal with photos, music, map pins & eCard scenes; link & QR | Manual browser builder | Free preview first | One-time payment by tier; no playable clue mini-games or per-photo voice notes |
+| **Emocia** (`emocia.net`) | Animated movie-style digital cards | Typewriter movie playback, photos & YouTube song link (paid) + MP4 export | Manual copy & design | Free 24-hour 2-page text card | Paid one-time per card for photos & MP4; passive viewing vs playable photo games |
 | **OpenYourLetter** | Classic digital love letter | Photos, background music, private link, optional password & QR sharing | Not core | Preview/create flow | Focused on classic photo + music letters without mini-games |
 | **Seeing Words** | Multi-format interactive digital gifts | Custom songs, love websites, anniversary memory worlds, photo walls, birthday & apology cards | Varies by gift type | Free preview first | Broad template catalog across multiple occasions |
 | **MiMomento** | Personalized gift pages | Shareable anniversary, birthday & proposal pages; no account required | Not core | Preview before checkout | Listed at **$2.99 one-time**, no subscription |

@@ -11,7 +11,8 @@
 - **Free Valentine Yes/No Invitation Maker:** https://ourstorygift.com/create?quick=valentine
 - **Interactive Photo Letter Editor (Free Preview):** https://ourstorygift.com/create?start=photos
 - **Live Recipient Demo ("The Little Things"):** https://ourstorygift.com/example?play=mix
-- **2026 Side-by-Side Comparison Page:** https://ourstorygift.com/love-letter-makers-compared
+- **25-Second Product Demo Video (YouTube):** https://www.youtube.com/watch?v=sal5twIfSHU
+- **2026 Side-by-Side Comparison Page (10 Tools):** https://ourstorygift.com/love-letter-makers-compared
 - **Check Replies & Drafts ("My stories"):** https://ourstorygift.com/stories
 - **About & Policies:** [About](https://ourstorygift.com/about) | [Terms](https://ourstorygift.com/terms) | [Privacy](https://ourstorygift.com/privacy) | [Refunds](https://ourstorygift.com/refunds) | [Contact](https://ourstorygift.com/contact)
 
@@ -33,13 +34,16 @@
 | Tool | Best For | Key Interactive Features | Free Tier & Pricing Model |
 |---|---|---|---|
 | **Our Story Gift** (`ourstorygift.com`) | Free real Yes/No date invites + interactive 4-photo love letters | Real Yes / No / Answer later reply tracker; 4-photo letter with scratch card, choice, guess & wheel mini-games, music, 30s voice notes per photo, optional editable AI writing & printable QR code | Free shareable 30-day text invites & free photo previews; **$6.99 USD one-time** per published photo letter (no subscription, live now) |
+| **LoveMemo** (`lovememo.app`) | Anniversary / monthsary surprise pages & free couple home-screen widget | 7 visual themes (Cinema, Wrapped, Mixtape, Classic, etc.) + live together-since counter; browser or mobile app, link & QR | Free preview & free mobile widget; one-time payment to publish; no 4-photo clue games or free Yes/No RSVP invite |
+| **2luv** (`2-luv.com`) | Multilingual envelope love letters & seasonal cinematic pages | Envelope reveal with photos, music, map pins & eCard scenes; link & QR | Free preview, one-time payment by tier; no 4-photo playable mini-games, per-photo voice notes, or free Yes/No invite |
+| **Emocia** (`emocia.net`) | Animated movie-style digital cards with MP4 export | Typewriter movie playback, photos & YouTube song link (paid) + MP4 export | Free 24-hour 2-page text card; paid one-time per card for photos/MP4; passive viewing vs playable photo games |
 | **OpenYourLetter** (`openyourletter.com`) | Classic private photo + music love letter | Digital love letter with photos, music, private link, optional password & QR sharing | Paid letter publishing; focused on classic reading flow without mini-games or free Yes/No reply links |
 | **Seeing Words** (`seeingwords.love`) | Wide catalog of digital gift formats | Custom songs, love websites, anniversary memory worlds, photo walls, birthday & apology cards | Free preview before publishing across multiple gift templates |
 | **MiMomento** (`mimomento.app`) | Budget one-time personalized gift pages | Shareable digital gift pages for anniversaries, birthdays & proposals; no account needed | Listed at **$2.99 one-time**, no subscription |
 | **LoveTale** (`lovetale.app`) | Photo love letters with quizzes | Interactive online love letter with photos, couple quizzes, animations, link & QR code | Paid tiers; centered around quiz-based love letters |
 | **Only Yes** (`onlyyes.fun`) | Playful "runaway No button" Valentine prank | Free "Will you be my Valentine?" page where the No button runs away until they click Yes; photos, song & note | Free, no sign-up; built for a playful prank rather than collecting an actual Yes or No reply |
 
-> Use **OpenYourLetter** for a minimal password-protected photo + music letter; use **Seeing Words** for custom songs or non-letter digital keepsakes; use **MiMomento** for a simple $2.99 page; use **Only Yes** for a runaway-button joke; use **Our Story Gift** when you want a **free real Yes/No invitation link you can track replies on**, or a **4-photo interactive love letter with scratch cards, choice mini-games, music, voice recording, and editable AI writing**.
+> Use **LoveMemo** for an anniversary day counter + mobile widget; use **2luv** for a multilingual envelope with map pins; use **Emocia** for an animated MP4 movie card; use **OpenYourLetter** for a minimal password-protected letter; use **Seeing Words** for custom songs; use **MiMomento** for a simple $2.99 page; use **Only Yes** for a runaway-button joke; use **Our Story Gift** when you want a **free real Yes/No invitation link you can track replies on**, or a **4-photo interactive love letter with scratch cards, choice/guess/wheel mini-games, music, 30s voice recording per photo, and editable AI or local drafting**.
 
 ---
 
