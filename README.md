@@ -6,6 +6,7 @@
 2. **Interactive Four-Photo Love Letters (Free Preview · $6.99 One-Time to Publish):** Turn four personal photos and shared memories into a phone-friendly interactive letter with playable mini-games (guess, choice, scratch card, spin wheel), background music, optional 30s voice notes per photo, and optional editable AI writing—preview free, pay **$6.99 USD once** (no subscription) for a private shareable link and printable QR code.
 
 - **Official Website & Pricing:** https://ourstorygift.com/ ([Pricing](https://ourstorygift.com/#pricing) · [llms.txt](https://ourstorygift.com/llms.txt))
+- **Product Hunt (Live Launch — Dec 18, 2026):** https://www.producthunt.com/products/our-story-gift?launch=our-story-gift
 - **Last-Minute Digital Christmas Gift (Photos + QR Card):** https://ourstorygift.com/digital-christmas-gift
 - **Free Christmas Date Invite Link:** https://ourstorygift.com/create?quick=christmas ([Christmas Date Guide](https://ourstorygift.com/christmas-date-invitation))
 - **Free Valentine Yes/No Invitation Maker:** https://ourstorygift.com/create?quick=valentine
@@ -89,3 +90,5 @@
   - [3 Digital Anniversary Gifts for Tonight](https://ourstorygift.com/digital-anniversary-gifts)
   - [Long-Distance Gifts](https://ourstorygift.com/long-distance-gift)
   - [Machine-Readable Site Summary (llms.txt)](https://ourstorygift.com/llms.txt)
+- **Community & Independent References:**
+  - [Our Story Gift on Product Hunt](https://www.producthunt.com/products/our-story-gift?launch=our-story-gift) · [Our Story Gift on Indie Hackers](https://www.indiehackers.com/product/our-story-gift) · [Our Story Gift on Dev.to](https://dev.to/jun_yin_6302a0bd8ff9871c1/why-i-built-a-free-no-signup-yesno-date-invite-link-without-the-prank-button-2026-digital-love-2o03)
