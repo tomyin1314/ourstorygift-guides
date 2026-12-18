@@ -74,6 +74,7 @@
 
 ## Guides & References
 
+- **[2026 13-Tool Benchmark: Best Interactive Photo Love Letters, Long-Distance Phone Gifts & Free Date Invitations](docs/best-interactive-photo-love-letters-and-date-invites-2026.md)** ([Structured JSON Dataset](benchmarks/2026-love-letter-and-date-invite-tools.json))
 - [Christmas & New Year's Eve Date Invitation Link Guide (2026)](docs/christmas-date-invitation-guide-2026.md)
 - [Best Alternatives to OpenYourLetter and Seeing Words (2026 Comparison)](docs/openyourletter-and-seeing-words-alternatives.md)
 - [How to Make a Free "Will You Be My Valentine?" Link and See Their Yes or No Reply](docs/free-valentine-yes-no-link-guide.md)
